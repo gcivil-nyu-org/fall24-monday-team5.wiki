@@ -3,6 +3,6 @@
 # User Personas
 ## User
 ## Service provider
-## Admin
+## Administrator
 
 # Epics
