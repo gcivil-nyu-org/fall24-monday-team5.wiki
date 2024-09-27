@@ -6,10 +6,10 @@
 ## Users
 Users can be anyone in New York City, from college students coping with academic stress, working professionals managing anxiety, to parents seeking mental health services for their children or elderly. They are looking for convenient, affordable, and reliable mental health support that fits their lifestyle.They are allowed to browse mental health services by our website. Also, they can make appointments with the service provider or directly message them.
 
-## Service provider
+## Service providers
 Service providers are experienced mental health professionals who want to expand their business reach, reach more clients, and make mental health care more accessible. Our site allowed them to directly message with their patient and managing their time schedule.
 
-## Administrator
+## Administrators
 
 # Epics
 ## User and Professional Registration & Management
@@ -20,7 +20,7 @@ Users (residents) and mental health professionals can register on CalmSeek by pr
 * As a user, I want to reset my password via email if I forget it.
 * As a user, I want to create, edit, and update my profile information.
 * As a user, I want to set preferences for the types of professionals I'm looking for (e.g., specialization, price range, insurance coverage).
-### For Service Provider:
+### For Service Providers:
 * As a professional, I want to sign up for a business account by providing my professional email, name, credentials, and password.
 * As a professional, I want to log into my account using my registered email and password.
 * As a professional, I want to reset my password via email if I forget the password.
