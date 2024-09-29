@@ -12,8 +12,8 @@ Service providers are experienced mental health professionals who want to expand
 ## Administrators
 
 # Epics
-## User and Professional Registration & Management
-Users (residents) and mental health professionals can register on CalmSeek by providing necessary information. They can manage their accounts, reset passwords, and edit their profiles. The platform ensures proper verification for professionals to maintain credibility.
+## Registration and Login
+Users (residents) and mental health professionals can register on CalmSeek by providing necessary information. They can manage their accounts, reset passwords. The platform ensures proper verification for professionals to maintain credibility.
 ### For Users:
 * As a user, I want to create an account by providing my email, username, and password.
 * As a user, I want to log into my account using my username and password.
@@ -30,10 +30,25 @@ Users (residents) and mental health professionals can register on CalmSeek by pr
 * As an admin, I want to review and verify the credentials of mental health professionals before approving their accounts.
 * As an admin, I want to manage user accounts, including the ability to suspend or delete accounts that violate platform policies.
 * As an admin, I want to oversee the registration process and ensure it complies with healthcare data protection regulations.
-### General Features:
-The system should securely store user data in compliance with healthcare privacy regulations.
-The platform should provide clear instructions on how to use the various account features.
-The registration process should be intuitive and user-friendly for both residents and professionals.
+
+
+
+
+## Profile Management
+Users (residents) and mental health professionals can create and edit their profiles. 
+### For Users:
+* As a user, I want to reset my password via email if I forget it.
+* As a user, I want to create, edit, and update my profile information.
+* As a user, I want to set preferences for the types of professionals I'm looking for (e.g., specialization, price range, insurance coverage).
+### For Service Providers:
+As a professional, I want to reset my password via email if I forget the password.
+* As a professional, I want to create and customize my profile page, including adding a bio, uploading a professional photo, and listing my specializations.
+* As a professional, I want to submit my credentials and licenses for verification to ensure platform credibility.
+### For Administrators:
+* As an admin, I want to review and verify the credentials of mental health professionals before approving their accounts.
+* As an admin, I want to manage user accounts, including the ability to suspend or delete accounts that violate platform policies.
+* As an admin, I want to oversee the registration process and ensure it complies with healthcare data protection regulations.
+
 
 ## Appointment Scheduling System
 This epic will handle the core functionality of booking appointments. It allows clients to view available time slots, book appointments with service providers, and manage their upcoming or past bookings.
