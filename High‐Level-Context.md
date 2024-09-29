@@ -10,6 +10,7 @@ Users can be anyone in New York City, from college students coping with academic
 Service providers are experienced mental health professionals who want to expand their business reach, reach more clients, and make mental health care more accessible. Our site allowed them to directly message with their patient and managing their time schedule.
 
 ## Administrators
+Administrators are responsible for ensuring the platform functions smoothly. They oversee account management, including reviewing and verifying the credentials of mental health professionals, and they manage compliance with platform policies. 
 
 # Epics
 ## Registration and Login
@@ -53,6 +54,7 @@ This epic will handle the core functionality of booking appointments. It allows 
 * As a User, I should be able to see my appointment and its detailed information.
 * As a User, I should be able to cancel or reschedule my appointment as per availability.
 ### For Service Providers:
+* As a provider, I should be able to set time slots for the appointments.
 * As a provider, I should be able to view all the appointments that have been booked.
 * As a provider, I should be able to cancel/update appointments.
 
