@@ -1,5 +1,5 @@
 # Context Diagram with Epics
-![Context Diagram drawio](https://github.com/user-attachments/assets/6f1521bf-44cf-4e8e-9d82-8b6165489488)
+![Context Diagram drawio (1)](https://github.com/user-attachments/assets/60038b56-8f06-488d-a9cf-961a9272350c)
 
 # User Personas
 
