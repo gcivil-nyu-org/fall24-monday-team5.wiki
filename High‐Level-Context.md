@@ -16,8 +16,8 @@ Administrators are responsible for ensuring the platform functions smoothly. The
 ## Registration and Login
 Users (residents) and mental health professionals can register on CalmSeek by providing necessary information. They can manage their accounts, reset passwords. The platform ensures proper verification for professionals to maintain credibility.
 ### For Users:
-As a user, I want to create an account by providing my email, username, and password.
-As a user, I want to log into my account using my username and password.coverage).
+* As a user, I want to create an account by providing my email, username, and password.
+* As a user, I want to log into my account using my username and password.coverage).
 ### For Service Providers:
 * As a professional, I want to sign up for a business account by providing my professional email, name, credentials, and password.
 * As a professional, I want to log into my account using my registered email and password.
