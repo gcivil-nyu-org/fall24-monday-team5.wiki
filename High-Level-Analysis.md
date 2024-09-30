@@ -1,4 +1,4 @@
-# Context Diagram with Epics
+# High Level Context Diagram
 ![Context Diagram drawio (1)](https://github.com/user-attachments/assets/60038b56-8f06-488d-a9cf-961a9272350c)
 
 # User Personas
