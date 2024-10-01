@@ -21,8 +21,6 @@ Users (residents) and mental health professionals can register on CalmSeek by pr
 ### For Service Providers:
 * As a professional, I want to sign up for a business account by providing my professional email, name, credentials, and password.
 * As a professional, I want to log into my account using my registered email and password.
-* As a professional, I want to reset my password via email if I forget the password.
-* As a professional, I want to submit my credentials and licenses for verification to ensure platform credibility.
 
 
 ## Profile Management
@@ -32,7 +30,7 @@ Users (residents) and mental health professionals can create and edit their prof
 * As a user, I want to create, edit, and update my profile information.
 * As a user, I want to set preferences for the types of professionals I'm looking for (e.g., specialization, price range, insurance coverage).
 ### For Service Providers:
-As a professional, I want to reset my password via email if I forget the password.
+* As a professional, I want to reset my password via email if I forget the password.
 * As a professional, I want to create and customize my profile page, including adding a bio, uploading a professional photo, and listing my specializations.
 * As a professional, I want to submit my credentials and licenses for verification to ensure platform credibility.
 ### For Administrators:
