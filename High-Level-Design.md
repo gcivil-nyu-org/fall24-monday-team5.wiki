@@ -1,10 +1,17 @@
 ## Deployment Diagram
 
-![deployment diagram](https://github.com/user-attachments/assets/553cbba2-ab33-483e-8103-1c62cee120a5)
+![deployment diagram drawio (1)](https://github.com/user-attachments/assets/4ce7aaa7-2bdf-4c12-96e2-6805517b42f1)
 
 
 ## Appointment Scheduling System
 
-![appointment scheduling system](https://github.com/user-attachments/assets/6b060cc4-5632-4d00-abf4-64bd57d20945)
+![sequence diagram - appointment system](https://github.com/user-attachments/assets/c6cc2391-19d1-428c-bee8-d0be741dfe4e)
+
+
+## Registration
+
+![sequence diagram - registration and login](https://github.com/user-attachments/assets/8284d19e-a824-469a-834b-dc59b72af87c)
+
+
 
 
