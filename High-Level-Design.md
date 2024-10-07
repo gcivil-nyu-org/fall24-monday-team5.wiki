@@ -1,6 +1,6 @@
 ## Deployment Diagram
 
-![deployment diagram drawio (1)](https://github.com/user-attachments/assets/4ce7aaa7-2bdf-4c12-96e2-6805517b42f1)
+![deployment diagram](https://github.com/user-attachments/assets/084bb823-e3d2-48e8-96e6-277ca5413bea)
 
 
 ## Appointment Scheduling System
